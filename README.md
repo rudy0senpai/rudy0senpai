@@ -329,28 +329,7 @@ def investigate_bug(error):
 
 ## 📊 Power level — GitHub statistics
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://gitcard-studio.creativecode.com.co/api/top-repos?username=rudy0senpai&theme=radical&locale=en" alt="Top repositories" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://gitcard-studio.creativecode.com.co/api/rank?username=rudy0senpai&theme=radical&locale=en" alt="Developer rank" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://gitcard-studio.creativecode.com.co/api/languages?username=rudy0senpai&theme=radical&locale=en" alt="Most used languages" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=rudy0senpai&theme=radical&locale=en" alt="GitHub trophies" width="100%"/>
-    </td>
-  </tr>
-</table>
+<table><tr><td><img src="https://ghstats.dev/api/card?username=rudy0senpai&theme=radical&orgs=rudy0senpai" alt="GitHub general statistics" width="100%"/></td><td><img src="https://gitcard-studio.creativecode.com.co/api/top-repos?username=rudy0senpai&theme=radical&locale=en" alt="Top repositories" width="100%"/></td></tr><tr><td><img src="https://gitcard-studio.creativecode.com.co/api/rank?username=rudy0senpai&theme=radical&locale=en" alt="Developer rank" width="100%"/></td><td><img src="https://gitcard-studio.creativecode.com.co/api/languages?username=rudy0senpai&theme=radical&locale=en" alt="Most used languages" width="100%"/></td></tr><tr><td colspan="2"><img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=rudy0senpai&theme=radical&locale=en" alt="GitHub trophies" width="100%"/></td></tr></table>
 
 ## 🐍 The contribution dragon
 
