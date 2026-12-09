@@ -1,6 +1,6 @@
 <!-- GENERATED FILE: edit data/profile.json and config/theme.json, then run npm run build. -->
 <p align="center">
-<img src="./assets/generated/banner.svg" width="100%" alt="Rudy0senpai"/>
+<img src="./assets/generated/hero.svg" alt="AnimeVerse profile banner" width="100%"/>
 </p>
 <p align="center">
 <img src="./assets/MyPPic.png" alt="Rudy0senpai avatar" width="150"/>
@@ -20,8 +20,6 @@
 <p align="center">
 <img src="./assets/generated/quote.svg" alt="AnimeVerse quote" width="100%"/>
 </p>
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## 🧬 Character dossier
 
@@ -46,8 +44,6 @@ const protagonist = {
 ```
 </details>
 
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
-
 ## 🏴‍☠️ The Grand Line — Tech inventory
 
 <p align="center">
@@ -55,8 +51,6 @@ const protagonist = {
 </p>
 
 <table><tr><td align="center"><code>React</code></td><td align="center"><code>GitHub</code></td><td align="center"><code>Linux</code></td><td align="center"><code>Bash</code></td><td align="center"><code>C</code></td><td align="center"><code>C++</code></td></tr><tr><td align="center"><code>Python</code></td><td align="center"><code>Pandas</code></td><td align="center"><code>Flask</code></td><td align="center"><code>SQLite</code></td><td align="center"><code>MySQL</code></td><td align="center"><code>Qt</code></td></tr><tr><td align="center"><code>Unity</code></td><td align="center"><code>Blender</code></td><td align="center"><code>Figma</code></td><td align="center"><code>JavaScript</code></td><td align="center"><code>CSS3</code></td><td align="center"><code>HTML5</code></td></tr></table>
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## 🧪 Dr. Stone's laboratory — Skills in training
 
@@ -70,8 +64,6 @@ const protagonist = {
 | 🎮 Game Development | Unity, C#, Blender |
 | 🐧 Linux Engineering | Arch-based distributions customization |
 | 🤖 AI Experiments | LLMs, local inference, AI agents |
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## 🌍 Multiverse saga — Project quests
 
@@ -137,8 +129,6 @@ A Linux customization project merging sleek desktop aesthetics with anime-inspir
 **Special abilities:** Custom branding, desktop theming, system customization.
 
 `Linux` · `Shell` · `System Customization`
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## ⚔️ Anime universes I call home
 
@@ -337,20 +327,15 @@ def investigate_bug(error):
 
 *Every bug is a mystery. Every error log is evidence.*
 
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
-
 ## 📊 Power level — GitHub statistics
 
 <table><tr><td><img src="https://ghstats.dev/api/card?username=rudy0senpai&theme=radical&orgs=rudy0senpai" alt="GitHub general statistics" width="100%"/></td><td><img src="https://gitcard-studio.creativecode.com.co/api/top-repos?username=rudy0senpai&theme=radical&locale=en" alt="Top repositories" width="100%"/></td></tr><tr><td><img src="https://gitcard-studio.creativecode.com.co/api/rank?username=rudy0senpai&theme=radical&locale=en" alt="Developer rank" width="100%"/></td><td><img src="https://gitcard-studio.creativecode.com.co/api/languages?username=rudy0senpai&theme=radical&locale=en" alt="Most used languages" width="100%"/></td></tr><tr><td colspan="2"><img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=rudy0senpai&theme=radical&locale=en" alt="GitHub trophies" width="100%"/></td></tr></table>
 
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
-
 ## 🐍 The contribution dragon
+
 <p align="center">
 <picture><source srcset="./assets/generated/contribution-snake.gif" type="image/gif"/><img src="./assets/generated/contribution-snake.svg" alt="GitHub contribution snake" width="100%"/></picture>
 </p>
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## 😂 Anime developer memes
 
@@ -376,16 +361,12 @@ The bug was not the problem. The bug was the friends we made along the way.
 
 </details>
 
-<img src="./assets/generated/divider.svg" width="100%" alt=""/> 
-
 ## 🎵 Current arc soundtrack
 
 <p align="center">
 <img src="https://img.shields.io/badge/OPENING-Developer%20No%20Uta-FF8C32?style=for-the-badge" alt="OPENING Developer No Uta"/> <img src="https://img.shields.io/badge/ENDING-Another%20Day%20of%20Debugging-FFD166?style=for-the-badge" alt="ENDING Another Day of Debugging"/>
 </p>
 **Current mood:** Somewhere between an epic shonen training arc and a Re:Zero mental breakdown.
-
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
 
 ## 🌐 The guild — Connect with me
 
@@ -398,12 +379,16 @@ Collaborations · Open Source · AI · Game Development · Anime Discussions
 <p align="center">
 <img src="./assets/macani.png" width="220" alt="MacAni Linux identity"/>
 </p>
-
+<p align="center">
+<img src="./assets/generated/footer.svg" width="100%" alt="AnimeVerse closing banner"/>
+</p>
 <p align="center">
 <b>Dreams don't run away. It's always the dreamer who does.</b>
 </p>
+<p align="center">
+<i>Until our next adventure... See you in the next episode! ✨</i>
+</p>
 
-<img src="./assets/generated/divider.svg" width="100%" alt=""/>
+---
 
-<img src="./assets/generated/footer.svg" width="100%" alt="See you next episode"/>
 <sub>Theme: **Nine-Tails Chakra** · Generated locally by [AnimeVerse Theme Engine](./docs/THEMING.md).</sub>
