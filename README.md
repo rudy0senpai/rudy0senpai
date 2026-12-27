@@ -33,10 +33,10 @@ A selection of projects from my development journey.
 ### 🎴 AniListVault — Anime & Manga Library
 
 <a href="https://github.com/rudy0senpai/AniListVault">
-  <img src="https://raw.githubusercontent.com/rudy0senpai/AniListVault/main/docs/screenshots/theme-anime-neon.png" width="49%" alt="AniListVault Anime Neon interface">
+  <img src="https://raw.githubusercontent.com/rudy0senpai/AniListVault/preview/anime-tab-library" width="49%" alt="AniListVault Anime section">
 </a>
 <a href="https://github.com/rudy0senpai/AniListVault">
-  <img src="https://raw.githubusercontent.com/rudy0senpai/AniListVault/main/docs/screenshots/theme-one-piece.png" width="49%" alt="AniListVault One Piece interface">
+  <img src="https://raw.githubusercontent.com/rudy0senpai/AniListVault/preview/dashboard_1" width="49%" alt="AniListVault dashboard">
 </a>
 
 A personal anime and manga collection app focused on organizing, tracking, and presenting a media library with customizable themes.
