@@ -33,7 +33,7 @@ A selection of projects from my development journey.
 ### 🎴 AniListVault — Anime & Manga Library
 
 <a href="https://github.com/rudy0senpai/AniListVault">
-  <img src="https://raw.githubusercontent.com/rudy0senpai/AniListVault/preview/anime-tab-library" width="49%" alt="AniListVault Anime section">
+  <img src="https://github.com/rudy0senpai/AniListVault/blob/main/preview/anime-tab-library.png" width="49%" alt="AniListVault Anime section">
 </a>
 <a href="https://github.com/rudy0senpai/AniListVault">
   <img src="https://github.com/rudy0senpai/AniListVault/blob/main/preview/dashboard_1.png" width="49%" alt="AniListVault dashboard">
